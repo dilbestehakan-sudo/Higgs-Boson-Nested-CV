@@ -1,0 +1,9 @@
+# Büyük veri dosyalarını engelle
+*.csv
+*.xlsx
+*.json
+
+# Python önbellek dosyalarını engelle
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
